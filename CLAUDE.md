@@ -74,3 +74,9 @@ docker compose up -d postgres db-migrate
 - [`README.md`](README.md)
 - [`AGENTS.md`](AGENTS.md)
 - [`docs/data-model.md`](docs/data-model.md)
+- [`specs/README.md`](specs/README.md) — índice de specs slice BD
+- [`specs/retail-schema.spec.md`](specs/retail-schema.spec.md) — slice BD del schema retail
+- [`specs/auth-bearer-token.spec.md`](specs/auth-bearer-token.spec.md) — slice BD de auth (`app_users`, `auth_audit_log`)
+- [`specs/persistence-postgres.spec.md`](specs/persistence-postgres.spec.md) — slice BD del mapeo aggregate↔SQL
+- [`specs/local-docker-runtime.spec.md`](specs/local-docker-runtime.spec.md) — slice BD del runtime compose
+- `../.github/specs/` — specs globales / cross-stack (autoridad)
